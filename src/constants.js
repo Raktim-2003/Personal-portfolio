@@ -83,7 +83,7 @@ export const experiences = [
     img: gameonix,
     role: "Front-end Developer",
     company: "Gameonix Esports & Gaming",
-    date: "May 2025 - present",
+    date: "May 2025 - Septembar 2025",
     desc: "At Gameonix, I am responsible for crafting responsive and user-centric web interfaces for gaming and esports platforms. My role involves converting design concepts into clean, scalable code using React.js and Tailwind CSS. I collaborate closely with designers and backend developers to deliver seamless UI/UX experiences, implement dynamic components, and ensure cross-browser compatibility. Additionally, I work with PHP for integrating APIs and handling backend interactions when needed.",
     skills: ["HTML", "CSS", "javaScript", "React.js", "php", "tailwind CSS"],
   },
@@ -182,7 +182,7 @@ export const projects = [
       "jupyter-notebook",
     ],
     github: "https://github.com/Raktim-2003/Car-Price-Prediction",
-    webapp: "https://csprep.netlify.app/",
+    // webapp: "https://csprep.netlify.app/",
   },
   {
     id: 2,
@@ -192,7 +192,7 @@ export const projects = [
     image: life ,
     tags: ["React JS", "API", "HTML", "CSS", "JavaScript"],
     github: "https://github.com/Raktim-2003/LifeLogix",
-    webapp: "https://movie-recommendation-app-jet.vercel.app/",
+    webapp: "https://life-logix.netlify.app",
   },
   {
     id: 3,
